@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baseball O'Neill Johnson | Portfolio</title>
+  <style>
+    /* Makes width and height include padding and borders */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f1ea;
+      color: #000000;
+      line-height: 1.6;
+    }
+
+    /* Centers the portfolio on the page */
+    .container {
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    /* Neo-brutalist card style: thick black border + hard offset shadow (0px blur) */
+    .card {
+      border: 3px solid #000000;
+      box-shadow: 6px 6px 0px #000000;
+      padding: 24px;
+      margin-bottom: 24px;
+      background-color: #ffffff;
+    }
+
+    .header {
+      background-color: #ffde59;
+      text-align: center;
+    }
+
+    /* border-radius: 50% turns a square div into a circle */
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+      background-color: #ffffff;
+      margin: 0 auto 16px auto;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* Fits an image cleanly inside the circle */
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 32px;
+    }
+
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 22px;
+      border-bottom: 3px solid #000000;
+      padding-bottom: 6px;
+    }
+
+    .interests {
+      background-color: #b8f2e6;
+    }
+
+    .foods {
+      background-color: #ffb5a7;
+    }
+
+    .socials {
+      background-color: #c8b6ff;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    /* Remove bullet points from the social links list */
+    .social-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .social-list li {
+      display: inline-block;
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }
+
+    /* Style each social link like a clickable neo-brutalist button */
+    .social-list a {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #ffffff;
+      color: #000000;
+      text-decoration: none;
+      font-weight: bold;
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+    }
+
+    .social-list a:hover {
+      background-color: #ffde59;
+    }
+
+    .footer {
+      background-color: #ffffff;
+      text-align: center;
+      padding: 14px 20px;
+      font-size: 14px;
+    }
+
+    .footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- 1. Header Section -->
+    <header class="card header">
+      <div class="profile-pic">
+        <img src="baseball.jpeg" alt="Profile picture">
+      </div>
+      <h1>Baseball O'Neill Johnson</h1>
+      <p>Real certified baseball. (Official)</p>
+    </header>
+
+    <main>
+      <!-- 2. Interests Section (Unordered List) -->
+      <section class="card interests">
+        <h2>Interests</h2>
+        <ul>
+          <li>Flying</li>
+          <li>Hanging out with other baseballs</li>
+          <li>Getting obliterated</li>
+          <li>Bats</li>
+          <li>Quantum Mechanics</li>
+        </ul>
+      </section>
+
+      <!-- 3. Favorite Foods Section (Ordered List) -->
+      <section class="card foods">
+        <h2>Favorite Foods</h2>
+        <ol>
+          <li>Ramen</li>
+          <li>Pizza</li>
+          <li>Tacos</li>
+          <li>Mangoes</li>
+          <li>Grass</li>
+        </ol>
+      </section>
+
+      <!-- 4. Socials Section (Unordered List of Links) -->
+      <section class="card socials">
+        <h2>Socials</h2>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/real.base.ball/" target="_blank">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/baseball-america/" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:baseball@example.com">Email</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- 5. Footer Section -->
+    <footer class="card footer">
+      <p>&copy; 2026 Baseball O'Neill Johnson. Made with HTML &amp; CSS.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
